@@ -1,4 +1,4 @@
 ___
 - [**Home**](Home)
-- [Contributing](Contribution-Guide)
+- [Contributing](Contribution-Guidelines)
 ___
