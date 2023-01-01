@@ -3,4 +3,4 @@ This place serves as a guide related to the gacha bot. It aims to teach basic co
 
 If you have suggestions or tips, please notify us in [our discord server](https://discord.gg/2mPhj8xhS5) or [open an issue](https://github.com/kennyhml/ark-gacha-bot/issues/new) to suggest a change.
 
-
+If you wish to contribute, please view the [contribution guide](Contribution-Guide) beforehand.
